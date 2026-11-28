@@ -9,7 +9,7 @@ Spring Boot task management API with a secured CI/CD pipeline
 ## Run locally
 (to complete)
 
-## Docker / Kubernetes / Jenkins
+## Docker / Kubernetes / Jenkinsqqqq
 (to complete)
 
 ## Security policy
